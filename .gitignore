@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment variables and secrets
+.env
+*.pem
+credentials.json
+config.json
+
+# AWS specific
+.aws/
